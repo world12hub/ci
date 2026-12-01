@@ -85,6 +85,11 @@ https://github.com/world12hub/example-teamcity/blob/master/pom.xml
 <img width="873" height="416" alt="image" src="https://github.com/user-attachments/assets/d58beed8-0170-4d23-91e8-e2fff1a2d2bf" />
 
 8. Мигрируйте `build configuration` в репозиторий.
+
+### Ответ:
+
+<img width="821" height="453" alt="image" src="https://github.com/user-attachments/assets/e362f203-6812-4d04-bb26-7913478215dc" />
+
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
 11. Дополните тест для нового метода на поиск слова `hunter` в новой реплике.
