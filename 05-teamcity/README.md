@@ -57,8 +57,17 @@ https://github.com/world12hub/example-teamcity/blob/master/pom.xml
 
 3. Сохраните необходимые шаги, запустите первую сборку master.
 
+### Ответ:
+
+<img width="1234" height="649" alt="image" src="https://github.com/user-attachments/assets/cf2a4bd0-0bc5-4075-911a-b9d08c137e92" />
+
 
 4. Поменяйте условия сборки: если сборка по ветке `master`, то должен происходит `mvn clean deploy`, иначе `mvn clean test`.
+
+### Ответ:
+
+<img width="969" height="266" alt="image" src="https://github.com/user-attachments/assets/544348be-ff0f-455a-93de-9bb211d2f588" />
+
 5. Для deploy будет необходимо загрузить [settings.xml](./teamcity/settings.xml) в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
 6. В pom.xml необходимо поменять ссылки на репозиторий и nexus.
 7. Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
