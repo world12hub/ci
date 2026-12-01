@@ -44,8 +44,20 @@ https://github.com/world12hub/example-teamcity
 ## Основная часть
 
 1. Создайте новый проект в teamcity на основе fork.
+
+### Ответ:
+
+<img width="1012" height="497" alt="image" src="https://github.com/user-attachments/assets/6e3b4dbb-ac6f-4727-96ef-0e7ec5e8bf8d" />
+
 2. Сделайте autodetect конфигурации.
+
+### Ответ:
+
+https://github.com/world12hub/example-teamcity/blob/master/pom.xml
+
 3. Сохраните необходимые шаги, запустите первую сборку master.
+
+
 4. Поменяйте условия сборки: если сборка по ветке `master`, то должен происходит `mvn clean deploy`, иначе `mvn clean test`.
 5. Для deploy будет необходимо загрузить [settings.xml](./teamcity/settings.xml) в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
 6. В pom.xml необходимо поменять ссылки на репозиторий и nexus.
