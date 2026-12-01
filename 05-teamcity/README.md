@@ -51,10 +51,6 @@ https://github.com/world12hub/example-teamcity
 
 2. Сделайте autodetect конфигурации.
 
-### Ответ:
-
-https://github.com/world12hub/example-teamcity/blob/master/pom.xml
-
 3. Сохраните необходимые шаги, запустите первую сборку master.
 
 ### Ответ:
@@ -69,8 +65,25 @@ https://github.com/world12hub/example-teamcity/blob/master/pom.xml
 <img width="969" height="266" alt="image" src="https://github.com/user-attachments/assets/544348be-ff0f-455a-93de-9bb211d2f588" />
 
 5. Для deploy будет необходимо загрузить [settings.xml](./teamcity/settings.xml) в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
+
+### Ответ:
+
+<img width="608" height="214" alt="image" src="https://github.com/user-attachments/assets/f0717829-0cca-48b6-b00b-3afd08fd51d0" />
+
+<img width="1003" height="334" alt="image" src="https://github.com/user-attachments/assets/96806940-eb5b-4723-92e0-6d76756ad3d7" />
+
 6. В pom.xml необходимо поменять ссылки на репозиторий и nexus.
+
+### Ответ:
+
+https://github.com/world12hub/example-teamcity/blob/master/pom.xml
+
 7. Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
+
+### Ответ:
+
+<img width="873" height="416" alt="image" src="https://github.com/user-attachments/assets/d58beed8-0170-4d23-91e8-e2fff1a2d2bf" />
+
 8. Мигрируйте `build configuration` в репозиторий.
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
