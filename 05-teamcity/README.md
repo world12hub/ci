@@ -36,7 +36,9 @@ https://github.com/world12hub/example-teamcity
 
 ### Ответ:
 
-<img width="873" height="37" alt="image" src="https://github.com/user-attachments/assets/f092325a-12e5-4cd2-a29c-599d75ae9378" />
+<img width="837" height="45" alt="image" src="https://github.com/user-attachments/assets/30c7997e-e495-492a-a3ae-44c46e0a220b" />
+
+<img width="1069" height="82" alt="image" src="https://github.com/user-attachments/assets/6c13a42a-c4ea-402f-b450-7c4e97393dcd" />
 
 
 ## Основная часть
