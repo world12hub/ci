@@ -30,7 +30,14 @@
 
 ### Ответ:
 
+https://github.com/world12hub/example-teamcity
+
 6. Создайте VM (2CPU4RAM) и запустите [playbook](./infrastructure).
+
+### Ответ:
+
+<img width="873" height="37" alt="image" src="https://github.com/user-attachments/assets/f092325a-12e5-4cd2-a29c-599d75ae9378" />
+
 
 ## Основная часть
 
