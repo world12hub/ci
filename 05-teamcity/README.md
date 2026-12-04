@@ -1,4 +1,4 @@
-# Домашнее задание к занятию 11 «Teamcity»
+<img width="1030" height="568" alt="image" src="https://github.com/user-attachments/assets/42b73b57-a807-40d9-8ebf-0cd73244642c" /># Домашнее задание к занятию 11 «Teamcity»
 
 ## Подготовка к выполнению
 
@@ -124,12 +124,38 @@ https://github.com/world12hub/example-teamcity/blob/feature/add_reply/src/test/j
 
 ### Ответ:
 
+<img width="1048" height="582" alt="image" src="https://github.com/user-attachments/assets/1a19bd15-2154-40c9-89c5-3d9cc151c11b" />
 
 15. Убедитесь, что нет собранного артефакта в сборке по ветке `master`.
+
+### Ответ:
+
+<img width="876" height="203" alt="image" src="https://github.com/user-attachments/assets/c97286e1-bde2-4b0d-a66f-3c5c941fa1a7" />
+
 16. Настройте конфигурацию так, чтобы она собирала `.jar` в артефакты сборки.
+
+### Ответ:
+
+<img width="917" height="193" alt="image" src="https://github.com/user-attachments/assets/241f87fa-3067-416a-b198-045fd465c38d" />
+
 17. Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
+
+### Ответ:
+
+<img width="1548" height="558" alt="image" src="https://github.com/user-attachments/assets/0a7640b3-f0de-47e9-8352-c92e6e022565" />
+
+
 18. Проверьте, что конфигурация в репозитории содержит все настройки конфигурации из teamcity.
+
+### Ответ:
+
+<img width="1030" height="568" alt="image" src="https://github.com/user-attachments/assets/2c9b7152-19b5-4375-a613-289ff088fb8c" />
+
 19. В ответе пришлите ссылку на репозиторий.
+
+### Ответ:
+
+https://github.com/world12hub/example-teamcity
 
 ---
 
