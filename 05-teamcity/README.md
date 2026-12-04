@@ -1,4 +1,4 @@
-<img width="1030" height="568" alt="image" src="https://github.com/user-attachments/assets/42b73b57-a807-40d9-8ebf-0cd73244642c" /># Домашнее задание к занятию 11 «Teamcity»
+# Домашнее задание к занятию 11 «Teamcity»
 
 ## Подготовка к выполнению
 
