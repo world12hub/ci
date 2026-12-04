@@ -115,7 +115,16 @@ https://github.com/world12hub/example-teamcity/blob/feature/add_reply/src/test/j
 Информация в ветке **feature/add_reply**: https://github.com/world12hub/example-teamcity/tree/feature/add_reply/src
 
 13. Убедитесь, что сборка самостоятельно запустилась, тесты прошли успешно.
+
+### Ответ:
+
+<img width="1475" height="483" alt="image" src="https://github.com/user-attachments/assets/24e82a90-46df-412f-8483-7bd58ddc2185" />
+
 14. Внесите изменения из произвольной ветки `feature/add_reply` в `master` через `Merge`.
+
+### Ответ:
+
+
 15. Убедитесь, что нет собранного артефакта в сборке по ветке `master`.
 16. Настройте конфигурацию так, чтобы она собирала `.jar` в артефакты сборки.
 17. Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
